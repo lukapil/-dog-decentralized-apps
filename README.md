@@ -1,6 +1,6 @@
 ## Preview
 
-![Preview](assets/IMG_0294.jpeg)
+![Preview](assets/DOG.jpg)
 # 🐕 $DOG Tracker
 
 Official repository for **$DOG Tracker** (iPhone) and **$DOGTV** (Samsung/Tizen).
