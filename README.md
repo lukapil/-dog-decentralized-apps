@@ -1,5 +1,7 @@
 ## Preview
 
+
+![Preview](assets/E886B29B-C0F6-4EFB-AF4E-AB8C3C93C95B.png)
 ![Preview](assets/DOG.jpg)
 # 🐕 $DOG Tracker
 
